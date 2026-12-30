@@ -1,0 +1,386 @@
+.my-applications {
+    width: 100%;
+    min-height: 100vh;
+    padding: 30px;
+    background: #f4f6fa;
+    color: #1d2939;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+
+.ma-header {
+    background: #172e50;
+    color: white;
+    padding: 35px 38px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.ma-header h1 {
+    font-size: 29px;
+    margin: 12px 0 8px;
+}
+
+.ma-header p {
+    font-size: 13px;
+    color: #d1dced;
+    margin: 0;
+}
+
+.ma-eyebrow {
+    color: #9eb9df;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.ma-header-icon {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, .12);
+    font-size: 36px;
+}
+
+/* Statistics */
+
+.ma-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.ma-stat-card {
+    background: white;
+    padding: 22px;
+    border: 1px solid #e6eaf0;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: .2s;
+}
+
+.ma-stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px #172e5012;
+}
+
+.ma-stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    background: #eaf0fb;
+    color: #24549a;
+    flex-shrink: 0;
+}
+
+.ma-stat-icon.green {
+    background: #e7f6ee;
+    color: #16834c;
+}
+
+.ma-stat-icon.orange {
+    background: #fff2e4;
+    color: #c77720;
+}
+
+.ma-stat-icon.red {
+    background: #fdecec;
+    color: #cf4141;
+}
+
+.ma-stat-card p {
+    margin: 0 0 7px;
+    color: #8490a2;
+    font-size: 12px;
+}
+
+.ma-stat-card h2 {
+    margin: 0;
+    font-size: 25px;
+    color: #1d2939;
+}
+
+/* Application Panel */
+
+.ma-panel {
+    background: white;
+    border: 1px solid #e6eaf0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.ma-panel-header {
+    padding: 25px;
+    border-bottom: 1px solid #edf0f4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.ma-panel-header h2 {
+    margin: 0 0 7px;
+    font-size: 19px;
+}
+
+.ma-panel-header p {
+    margin: 0;
+    color: #8490a2;
+    font-size: 12px;
+}
+
+.ma-search {
+    height: 43px;
+    width: 240px;
+    border: 1px solid #dce2eb;
+    border-radius: 6px;
+    padding: 0 13px;
+    outline: none;
+    font-size: 13px;
+}
+
+.ma-search:focus {
+    border-color: #3267b5;
+}
+
+/* Filters */
+
+.ma-filters {
+    padding: 18px 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.ma-filter-btn {
+    padding: 9px 15px;
+    border: 1px solid #dce2eb;
+    border-radius: 5px;
+    background: white;
+    color: #526176;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.ma-filter-btn.active {
+    background: #24549a;
+    color: white;
+    border-color: #24549a;
+}
+
+/* Table */
+
+.ma-table-wrapper {
+    overflow-x: auto;
+}
+
+.ma-table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+}
+
+.ma-table th {
+    background: #f4f7fc;
+    color: #526176;
+    padding: 16px 20px;
+    text-align: left;
+    font-size: 11px;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+}
+
+.ma-table td {
+    padding: 18px 20px;
+    border-bottom: 1px solid #edf0f4;
+    font-size: 12px;
+    color: #475467;
+}
+
+.ma-table tbody tr:hover {
+    background: #fafcff;
+}
+
+.ma-company {
+    font-weight: bold;
+    color: #1d2939;
+    font-size: 13px;
+}
+
+.ma-role {
+    color: #667085;
+}
+
+.ma-status {
+    display: inline-block;
+    padding: 7px 11px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.ma-status.applied {
+    background: #eaf0fb;
+    color: #24549a;
+}
+
+.ma-status.review {
+    background: #fff2e4;
+    color: #c77720;
+}
+
+.ma-status.selected {
+    background: #e7f6ee;
+    color: #16834c;
+}
+
+.ma-status.rejected {
+    background: #fdecec;
+    color: #cf4141;
+}
+
+.ma-view-btn {
+    padding: 9px 14px;
+    border: none;
+    border-radius: 5px;
+    background: #24549a;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.ma-view-btn:hover {
+    background: #172e50;
+}
+
+.ma-empty {
+    text-align: center;
+    padding: 45px 20px !important;
+    color: #8490a2 !important;
+}
+
+.ma-footer {
+    text-align: center;
+    color: #8490a2;
+    font-size: 11px;
+    margin-top: 25px;
+}
+
+/* Details Modal */
+
+.ma-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(23, 46, 80, .55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.ma-modal {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 28px;
+    border-radius: 10px;
+}
+
+.ma-modal h2 {
+    color: #172e50;
+    margin-top: 0;
+}
+
+.ma-modal p {
+    font-size: 13px;
+    color: #526176;
+    margin: 15px 0;
+}
+
+.ma-close-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #24549a;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Responsive */
+
+@media(max-width: 900px) {
+    .ma-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .my-applications {
+        padding: 14px;
+    }
+
+    .ma-header {
+        padding: 23px 18px;
+    }
+
+    .ma-header h1 {
+        font-size: 22px;
+    }
+
+    .ma-header-icon {
+        width: 52px;
+        height: 52px;
+        font-size: 26px;
+    }
+
+    .ma-stats {
+        gap: 10px;
+    }
+
+    .ma-stat-card {
+        padding: 13px;
+        gap: 9px;
+    }
+
+    .ma-stat-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 19px;
+    }
+
+    .ma-stat-card h2 {
+        font-size: 21px;
+    }
+
+    .ma-stat-card p {
+        font-size: 10px;
+    }
+
+    .ma-search {
+        width: 100%;
+    }
+
+    .ma-panel-header {
+        padding: 18px;
+    }
+}
